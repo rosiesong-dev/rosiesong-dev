@@ -42,6 +42,7 @@
 <p align="left">
   <strong>Frontend & Backend:</strong><br>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
@@ -56,6 +57,17 @@
   <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40"/>
 </p>
 
+<p align="left">
+  <strong>Platform & Infrastructure:</strong><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/argocd/argocd-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="40"/>
+</p>
+
 
 
 
@@ -68,12 +80,32 @@
 
 <p align="left">
   <strong>Data Engineering & Quality:</strong><br>
-  Great Expectations • Soda Core • Data Quality Validation • Data Processing • Data Pipelines
+  Great Expectations • Soda Core • Data Quality Validation • Data Processing • Data Pipelines • S3 (SeaweedFS) • Apache Parquet • Trino • Hive Metastore
 </p>
 
 <p align="left">
-  <strong>Workflow Orchestration:</strong><br>
-  Apache Airflow • Argo Workflows
+  <strong>Data Streaming:</strong><br>
+  Apache Kafka (Strimzi) • Kafka Connect (Debezium JDBC) • Redpanda Connect • Apache Flink (Flink SQL, Kubernetes Operator)
+</p>
+
+<p align="left">
+  <strong>Workflow Orchestration & GitOps:</strong><br>
+  Apache Airflow • Argo Workflows • Argo CD (ApplicationSet) • Helm • Kustomize
+</p>
+
+<p align="left">
+  <strong>Container & Kubernetes:</strong><br>
+  Kubernetes • Docker • Rancher Desktop
+</p>
+
+<p align="left">
+  <strong>Monitoring & Testing:</strong><br>
+  Prometheus • Grafana • Kafka Exporter • Apache JMeter
+</p>
+
+<p align="left">
+  <strong>Auth & Security:</strong><br>
+  Keycloak (OIDC)
 </p>
 
 <p align="left">
@@ -83,7 +115,12 @@
 
 <p align="left">
   <strong>DevOps & Tools:</strong><br>
-  Docker • Linux (Ubuntu) • Git • Redis • Unity • Postman • Figma • Raspberry Pi • Arduino
+  Docker • Linux (Ubuntu) • Git • Redis • Unity • Postman • Figma • Raspberry Pi • Arduino • PowerShell • Confluence
+</p>
+
+<p align="left">
+  <strong>Currently Learning:</strong><br>
+  Terraform • OpenTelemetry • Observability (logs · traces)
 </p>
 
 
