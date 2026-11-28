@@ -120,7 +120,7 @@
 
 <p align="left">
   <strong>Currently Learning:</strong><br>
-  Terraform • OpenTelemetry • Observability (logs · traces)
+  Terraform • OpenTelemetry 
 </p>
 
 
