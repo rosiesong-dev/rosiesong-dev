@@ -9,15 +9,15 @@
 <h2 align="left">🐰 About Me:</h2>
 <p align="left"> 
   
-- 🔭 I’m working on Physical AI and AI engineering projects at MegazoneCloud, with a focus on data quality validation, data processing, and workflow orchestration.
-- 🌱 I’m currently exploring Physical AI, AI infrastructure, data quality frameworks (Great Expectations & Soda Core), and workflow orchestration tools (Airflow & Argo).
-- 👯 I’m interested in collaborating on LLM, RAG systems, AI application development, LAM, Physical AI, AI infrastructure, data quality frameworks (Great Expectations & Soda Core), and workflow orchestration tools (Airflow & Argo).
-- 🤔 I'm looking for hands-on experience in prompt engineering projects(LLM) or AI infrastructure projects.
-- 💬 Ask me about AI, LLMs, LAM, or anything related to gaining experience in tech!
+- 🔭 I’m working on cloud-native data platforms — Kafka-based streaming pipelines, stream processing with Apache Flink, and GitOps deployment on Kubernetes.
+- 🌱 I’m currently exploring observability, Infrastructure as Code (Terraform), and lakehouse tooling (Trino, Parquet).
+- 👯 I’m interested in collaborating on AI infrastructure, data streaming pipelines, MLOps, and LLM / RAG applications.
+- 🤔 I’m looking for hands-on experience in large-scale data platforms and cloud-native AI infrastructure.
+- 💬 Ask me about Kubernetes, Kafka, GitOps, AI/LLMs, or anything about growing in tech!
 - 📫 How to reach me: yejisong@mz.co.kr (Work) or rosio.dev@gmail.com (Personal)
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: Hablo un poco de español, pero entiendo más de lo que puedo hablar >.<
-- 🗣️ Languages: Bilingual(Korean & English), and Spanish
+- 🗣️ Languages: Bilingual (Korean & English), and Spanish
  
 
 </br>
